@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>milora — Make room for what matters</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <section class="auth-shell" id="authScreen">
+    <div class="auth-card">
+      <div class="auth-brand">milora</div>
+      <div class="sub">Make room for what matters.</div>
+      <h1 id="authTitle">Welcome back</h1>
+      <p class="sub" id="authSubtitle">Sign in to continue to your workspace.</p>
+      <div class="auth-error" id="authError"></div>
+      <div class="field"><label>Email address</label><input id="authEmail" type="email" autocomplete="email"
+          placeholder="you@example.com"></div>
+      <div class="field"><label>Password</label><input id="authPassword" type="password" autocomplete="current-password"
+          placeholder="At least 8 characters"></div>
+      <button class="primary" id="authSubmit" style="width:100%;padding:13px" onclick="submitAuth()">Sign in</button>
+      <div class="auth-switch"><span id="authSwitchText">New to Milora?</span> <button onclick="toggleAuthMode()"
+          id="authSwitchButton">Create an account</button></div>
+      <p class="auth-note">Your goals, tasks, and habits are stored in your private workspace. Use a password you do not
+        use on other websites.</p>
+      <div class="auth-loading" id="authLoading" style="display:none">Connecting securely…</div>
+    </div>
+  </section>
+  <div id="appRoot">
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="wordmark">milora</span></div>
+        <div>
+          <div class="navlabel">Workspace</div>
+          <nav class="nav">
+            <button class="active" data-page="dashboard">◫ &nbsp; Dashboard</button><button data-page="goals">◎ &nbsp;
+              My Goals</button><button data-page="habits">↻ &nbsp; Habits</button><button data-page="calendar">▦ &nbsp;
+              Calendar</button>
+          </nav>
+        </div>
+        <div>
+          <div class="navlabel">Personal</div>
+          <nav class="nav"><button data-page="locked">♙ &nbsp; Locked Goals</button><button data-page="lockedHabits">⌑
+              &nbsp; Locked Habits</button><button data-page="settings">⚙ &nbsp; Settings</button></nav>
+        </div>
+        <div class="sidebar-profile">
+          <div class="avatar" id="sidebarAvatar">M</div>
+          <div class="sidebar-profile-info"><span class="sidebar-profile-name" id="sidebarUsername">Milora
+              user</span><span class="sidebar-profile-caption">PERSONAL WORKSPACE</span></div>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar"><b id="crumb">Dashboard</b>
+          <div class="topactions"><button class="iconbtn" onclick="toggleTheme()" id="themeToggle"
+              title="Toggle appearance">◐</button><button class="ghost" id="signOutButton" onclick="confirmSignOut()"
+              title="Sign out">Sign out</button></div>
+        </header>
+        <div class="content" id="view"></div>
+      </main>
+      <nav class="mobile-nav nav" aria-label="Primary navigation"><button data-page="dashboard"
+          aria-label="Dashboard"><span>◫</span><small>Home</small></button><button data-page="goals"
+          aria-label="Goals"><span>◎</span><small>Goals</small></button><button data-page="habits"
+          aria-label="Habits"><span>↻</span><small>Habits</small></button><button data-page="calendar"
+          aria-label="Calendar"><span>▦</span><small>Calendar</small></button><button data-page="settings"
+          aria-label="Settings"><span>⚙</span><small>Settings</small></button></nav>
+    </div>
+  </div>
+  <div class="modalback" id="modalback">
+    <div class="modal" id="modal"></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+
+</html>
