@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title">
+  <title id="title">Milora — Grow Better</title>
+  <defs><linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#78917e"/><stop offset="1" stop-color="#dce3d4"/></linearGradient></defs>
+  <path fill="#f4f0e8" d="M20 137c31-2 45-85 82-85 23 0 42 26 62 47l-23 28c-15-16-24-27-36-27-21 0-34 48-85 37Z"/>
+  <path fill="url(#leaf)" d="M92 143c48 1 91-82 151-91-6 48-7 95-61 99-31 2-55-3-90-8Z"/>
+  <path fill="#849a87" d="M92 143c35-9 73-57 114-81-28 42-50 75-87 83Z" opacity=".9"/>
+  <path fill="#e6eee4" d="M169 31c3 11 9 17 21 21-12 3-18 9-21 21-3-12-9-18-21-21 12-4 18-10 21-21Z"/>
+  <path stroke="#c4d0c3" stroke-width="2" d="M263 37v113"/>
+  <text x="292" y="104" fill="#f4f0e8" font-family="Manrope,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Milora</text>
+  <text x="294" y="142" fill="#aab9a7" font-family="Arial,sans-serif" font-size="24" letter-spacing="8">Grow Better</text>
+</svg>

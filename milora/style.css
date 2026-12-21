@@ -1198,6 +1198,14 @@
       color: #F3F0E9
     }
 
+    .brand img.wordmark {
+      display: block;
+      width: 215px;
+      height: auto;
+      max-width: 100%;
+      object-fit: contain
+    }
+
     .navlabel {
       color: #858B8C;
       font-size: 10px;
