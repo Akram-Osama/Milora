@@ -1767,6 +1767,22 @@
       background: var(--soft)
     }
 
+    .avatar-crop-wrap {
+      width: min(320px, 100%);
+      aspect-ratio: 1;
+      margin: 14px auto;
+      overflow: hidden;
+      border-radius: 14px;
+      background: #1c1c1c;
+      touch-action: none;
+      cursor: grab
+    }
+
+    .avatar-crop-wrap:active { cursor: grabbing }
+    .avatar-crop-wrap canvas { display: block; width: 100%; height: 100% }
+    .avatar-zoom { max-width: 320px; margin: 0 auto }
+    .avatar-zoom input { width: 100%; accent-color: var(--accent) }
+
     .avatar img {
       width: 100%;
       height: 100%;
